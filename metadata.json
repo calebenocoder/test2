@@ -1,0 +1,6 @@
+{
+  "name": "TrafficFlow Sim",
+  "description": "A 2D traffic simulation engine that allows users to overlay dynamic traffic flows on custom map images with configurable lane properties.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
